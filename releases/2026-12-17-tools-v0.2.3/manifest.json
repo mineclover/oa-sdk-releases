@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "2026-12-17-tools-v0.2.3",
+  "sourceRevision": "8865a5d367736c2672ecefac87f9c6afc5000a27",
+  "packages": [
+    {
+      "name": "@oa-sdk/tools",
+      "version": "0.2.3",
+      "tarball": "packages/oa-sdk-tools-0.2.3.tgz",
+      "integrity": "sha512-qUo3cqnBVyAZZfkkYy6//WjKRjE4+Ld1cxVd6Zp9b1lCME548uTPawhAjsClH/s65o+tqPyWT6xglRBX30h0ow=="
+    },
+    {
+      "name": "@oa-sdk/mcp-mesh",
+      "version": "0.1.4",
+      "tarball": "packages/oa-sdk-mcp-mesh-0.1.4.tgz",
+      "integrity": "sha512-k8CKlw55UM3MPeKgESUjkMs/hBoKReZ+Pri5E+Ysz+ZMBd67u3gfiySqn7mNTtLnjeBXRoe/a2dpC+RfBzanTg=="
+    }
+  ]
+}
